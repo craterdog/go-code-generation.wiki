@@ -85,7 +85,7 @@ The class models for the `synthesizer` package are:
 ![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
 
 The class model for the `generator` package is:
-![Generator Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generator.jpg)
+![Generators Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generators.jpg)
 
 And the universal constructors and global functions for the `module` package are:
 ![Module Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module.jpg)
