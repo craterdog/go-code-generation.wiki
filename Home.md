@@ -74,19 +74,15 @@ for classDeclarations.HasNext() {
 The package structure for this `github` project is as follows:
 ![Package Structure](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Packages.jpg)
 
-The class model for the `analyzer` package is:
-![Analyzers Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Analyzers.jpg)
-
-The class models for the `synthesizer` package are:
-![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
-
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Synthesizers.jpg)
-
-![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
-
 The class model for the `generator` package is:
 ![Generators Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generators.jpg)
 
-And the universal constructors and global functions for the `module` package are:
-![Module Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module.jpg)
+The class model for the package synthesizers in the `synthesizer` package is:
+![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
+
+The class model for the class synthesizers in the `synthesizer` package is:
+![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Synthesizers.jpg)
+
+The class model for the module synthesizers in the `synthesizer` package is:
+![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
 
