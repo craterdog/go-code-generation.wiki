@@ -3904,7 +3904,7 @@
 											"top": 436,
 											"width": 247,
 											"height": 13,
-											"text": "gen.PackageTemplateDriven"
+											"text": "PackageTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
@@ -17005,7 +17005,7 @@
 											"top": 1108,
 											"width": 247,
 											"height": 13,
-											"text": "gen.ClassTemplateDriven"
+											"text": "ClassTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
@@ -19182,7 +19182,7 @@
 											"top": 340,
 											"width": 255,
 											"height": 13,
-											"text": "gen.ModuleTemplateDriven"
+											"text": "ModuleTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
@@ -20060,7 +20060,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "gen.PackageTemplateDriven",
+					"name": "PackageTemplateDriven",
 					"operations": [
 						{
 							"_type": "UMLOperation",
@@ -20260,7 +20260,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "gen.ModuleTemplateDriven",
+					"name": "ModuleTemplateDriven",
 					"operations": [
 						{
 							"_type": "UMLOperation",
@@ -20380,7 +20380,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "gen.ClassTemplateDriven",
+					"name": "ClassTemplateDriven",
 					"operations": [
 						{
 							"_type": "UMLOperation",
@@ -23943,7 +23943,7 @@
 											"top": 524,
 											"width": 247,
 											"height": 13,
-											"text": "gen.ModuleTemplateDriven"
+											"text": "ModuleTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
@@ -24225,7 +24225,7 @@
 											"top": 556,
 											"width": 255,
 											"height": 13,
-											"text": "gen.PackageTemplateDriven"
+											"text": "PackageTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
@@ -24579,7 +24579,7 @@
 											"top": 524,
 											"width": 247,
 											"height": 13,
-											"text": "gen.ClassTemplateDriven"
+											"text": "ClassTemplateDriven"
 										},
 										{
 											"_type": "LabelView",
