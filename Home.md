@@ -6,24 +6,46 @@ can be integrated into a Go module.  Note, to generate Go code for your project
 using a command-line interface use the `github` project located
 [here](https://github.com/craterdog/go-development-tools).
 
-The code generators in this project operate as follows:
-1. Run an _analyzer_ on the _abstract syntax tree_ (AST) for a model pulling out
-   the information that is relevant to code generation.
-1. Pass the relevant information to a template-driven _synthesizer_ that merges
-   the information with task specific code templates to create _Crater Dog
+The code generators in this project operate on the _abstract syntax tree_ (AST)
+for a design model—either a language syntax, or a Go class model as follows:
+1. A template-driven _synthesizer_ uses the information from the design model to
+   create task specific code snippets consistent with the _Crater Dog
    Technologies™_ (craterdog)
-   [Coding Conventions](https://github.com/craterdog/go-class-model/wiki)
-   compliant code snippets.
-1. Pass the code snippets to a file-type specific code _generator_ for the final
-   code assembly.
+   [Coding Conventions](https://github.com/craterdog/go-class-model/wiki).
+1. A file-type specific code _generator_ assembles these code snippets into a
+   final Go file that is also compliant with the coding conventions.
 
-Let's look at each of those steps in more detail.
-
-### AST Analysis
-
-### Template-Based Synthesis
+Let's look at this process in more detail.
 
 ### Code Generation
+The code generators are file-type specific and can generate the following types
+of Go files:
+ * `Module.go` - This root-level file promotes the package-level type and class
+   declarations to the module level and provides universal constructors for each
+   class.
+ * `Package.go` - Each package has one of these files that defines the types and
+   classes exported by the package.
+ * `<className>.go` - Each abstract class defined within a package has a
+   concrete implementation defined in a separate file with the class name.
+
+### Template-Based Synthesis
+Whereas code generators enforce the overall structure of the types of Go files
+described above, the template-based synthesizers each target a specific kind of
+generated file within a Go file type:
+ * `ModuleTemplateDriven`
+   * `ModuleSynthesizer`
+ * `PackageTemplateDriven`
+   * `PackageSynthesizer`
+   * `AstSynthesizer`
+   * `GrammarSynthesizer`
+ * `ClassTemplateDriven`
+   * `ClassSynthesizer`
+   * `NodeSynthesizer`
+   * `TokenSynthesizer`
+   * `ScannerSynthesizer`
+   * `ParserSynthesizer`
+   * `ValidatorSynthesizer`
+   * `FormatterSynthesizer`
 
 ### Getting Started
 If you want to add code generation capabilities to your own `github` project
@@ -56,7 +78,7 @@ for classDeclarations.HasNext() {
 	var className = classDeclaration.GetDeclaration().GetName()
 	className = sts.TrimSuffix(className, "ClassLike")
 	className = uti.MakeLowerCase(className)
-	var classSynthesizer = gen.ClassSynthesizer(model, className)
+	var classSynthesizer = gen.NodeSynthesizer(model, className)
 	source = generator.GenerateClass(
 		moduleName,
 		packageName,
@@ -83,6 +105,9 @@ The class model for the module synthesizers in the `synthesizer` package is:
 The class model for the package synthesizers in the `synthesizer` package is:
 ![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
 
-The class model for the class synthesizers in the `synthesizer` package is:
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Synthesizers.jpg)
+The class model for the AST synthesizers in the `synthesizer` package is:
+![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/AST%20Synthesizers.jpg)
+
+The class model for the grammar synthesizers in the `synthesizer` package is:
+![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Grammar%20Synthesizers.jpg)
 
