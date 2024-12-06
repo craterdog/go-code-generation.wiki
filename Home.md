@@ -33,19 +33,20 @@ Whereas code generators enforce the overall structure of the types of Go files
 described above, the template-based synthesizers each target a specific kind of
 generated file within a Go file type:
  * `ModuleTemplateDriven`
-   * `ModuleSynthesizer`
+   * `ModuleSynthesizer` - Creates a `Module.go` file associated with a set of
+     packages.
  * `PackageTemplateDriven`
-   * `PackageSynthesizer`
-   * `AstSynthesizer`
-   * `GrammarSynthesizer`
+   * `PackageSynthesizer` - Creates an example `Package.go` file.
+   * `AstSynthesizer` - Creates an `ast/Package.go` file based on a model.
+   * `GrammarSynthesizer` - Creates  `grammar/Package.go` file based on a model.
  * `ClassTemplateDriven`
-   * `ClassSynthesizer`
-   * `NodeSynthesizer`
-   * `TokenSynthesizer`
-   * `ScannerSynthesizer`
-   * `ParserSynthesizer`
-   * `ValidatorSynthesizer`
-   * `FormatterSynthesizer`
+   * `ClassSynthesizer` - Creates a class template based on its abstract interfaces.
+   * `NodeSynthesizer` - Creates an AST node class based on an AST.
+   * `TokenSynthesizer` - Creates a `Token` class for use by the scanner.
+   * `ScannerSynthesizer` - Creates the `Scanner` class based on an AST.
+   * `ParserSynthesizer` - Creates the `Parser` class based on an AST.
+   * `ValidatorSynthesizer` - Creates the `Validator` class based on an AST.
+   * `FormatterSynthesizer` - Creates the `Formatter` class based on language syntax.
 
 ### Getting Started
 If you want to add code generation capabilities to your own `github` project
@@ -60,13 +61,13 @@ import (
 	sts "strings"
 )
 
-// Retrieve the AST for the class model.
+// Retrieve the example class model.
 var packageName = "example"
 var filename = packageName + "/Package.go"
 var source = uti.ReadFile(filename)
 var model = mod.ParseSource(source)
 
-// Generate the example concrete classes based on the class model.
+// Generate the concrete class templates based on the class model.
 var moduleName = "github.com/craterdog/go-test-example/v2"
 var generator = gen.ClassGenerator()
 var interfaceDeclarations = model.GetInterfaceDeclarations()
@@ -78,7 +79,7 @@ for classDeclarations.HasNext() {
 	var className = classDeclaration.GetDeclaration().GetName()
 	className = sts.TrimSuffix(className, "ClassLike")
 	className = uti.MakeLowerCase(className)
-	var classSynthesizer = gen.NodeSynthesizer(model, className)
+	var classSynthesizer = gen.ClassSynthesizer(model, className)
 	source = generator.GenerateClass(
 		moduleName,
 		packageName,
