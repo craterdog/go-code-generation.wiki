@@ -21,7 +21,7 @@ Let's look at this process in more detail.
 The code generators are file-type specific and can generate the following types
 of Go files:
  * `Module.go` - This root-level file promotes the package-level type and class
-   declarations to the module level and provides universal constructors for each
+   declarations to the module level and provides default constructors for each
    class.
  * `Package.go` - Each package has one of these files that defines the types and
    classes exported by the package.

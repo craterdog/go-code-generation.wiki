@@ -7931,7 +7931,7 @@
 											"top": 423,
 											"width": 279,
 											"height": 13,
-											"text": "+CreateUniversalConstructors(): string",
+											"text": "+CreateDefaultConstructors(): string",
 											"horizontalAlignment": 0
 										}
 									],
@@ -8941,7 +8941,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGTkmXptkd+d1g="
 							},
-							"name": "CreateUniversalConstructors",
+							"name": "CreateDefaultConstructors",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
