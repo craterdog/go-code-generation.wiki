@@ -26,11 +26,11 @@ of Go files:
  * `Package.go` - Each package has one of these files that defines the types and
    classes exported by the package.
  * `<className>.go` - Each abstract class defined within a package has a
-   concrete implementation defined in a separate file with the class name.
+   concrete implementation defined in a separate file based on the class name.
 
 ### Template-Based Synthesis
 Whereas code generators enforce the overall structure of the types of Go files
-described above, the template-based synthesizers each target a specific kind of
+described above, each template-based synthesizer targets a specific kind of
 generated file within a Go file type:
  * `ModuleTemplateDriven`
    * `ModuleSynthesizer` - Creates a `Module.go` file associated with a set of
@@ -41,17 +41,17 @@ generated file within a Go file type:
    * `GrammarSynthesizer` - Creates  `grammar/Package.go` file based on a model.
  * `ClassTemplateDriven`
    * `ClassSynthesizer` - Creates a class template based on its abstract interfaces.
-   * `NodeSynthesizer` - Creates an AST node class based on an AST.
+   * `NodeSynthesizer` - Creates an AST node class based on a model.
    * `TokenSynthesizer` - Creates a `Token` class for use by the scanner.
-   * `ScannerSynthesizer` - Creates the `Scanner` class based on an AST.
-   * `ParserSynthesizer` - Creates the `Parser` class based on an AST.
-   * `ValidatorSynthesizer` - Creates the `Validator` class based on an AST.
-   * `FormatterSynthesizer` - Creates the `Formatter` class based on language syntax.
+   * `ScannerSynthesizer` - Creates the `Scanner` class based on a model.
+   * `ParserSynthesizer` - Creates the `Parser` class based on a model.
+   * `ValidatorSynthesizer` - Creates the `Validator` class based on a model.
+   * `FormatterSynthesizer` - Creates the `Formatter` class based on a model.
 
 ### Getting Started
 If you want to add code generation capabilities to your own `github` project
 you can do something like the following which generates the `ast/Package.go`
-and `grammar.Package.go` files containing the class models for the language
+and `grammar/Package.go` files containing the class models for the language
 syntax notation defined in a `Syntax.cdsn` file:
 ```go
 import (
