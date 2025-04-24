@@ -11,7 +11,7 @@ for a design model—either a language syntax, or a Go class model as follows:
 1. A template-driven _synthesizer_ uses the information from the design model to
    create task specific code snippets consistent with the _Crater Dog
    Technologies™_ (craterdog)
-   [Coding Conventions](https://github.com/craterdog/go-class-model/wiki).
+   [Coding Conventions](https://github.com/craterdog/go-class-model/wiki/Coding-Conventions).
 1. A file-type specific code _generator_ assembles these code snippets into a
    final Go file that is also compliant with the coding conventions.
 
