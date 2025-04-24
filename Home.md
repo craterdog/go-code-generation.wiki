@@ -95,20 +95,26 @@ for classDeclarations.HasNext() {
 
 ### Under the Covers
 The package structure for this `github` project is as follows:
+
 ![Package Structure](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Packages.jpg)
 
 The class model for the `generator` package is:
+
 ![Generators Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generators.jpg)
 
 The class model for the module related synthesizers in the `synthesizer` package is:
+
 ![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
 
 The class model for the package related synthesizers in the `synthesizer` package is:
+
 ![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
 
 The class model for the AST related synthesizers in the `synthesizer` package is:
+
 ![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/AST%20Synthesizers.jpg)
 
 The class model for the grammar related synthesizers in the `synthesizer` package is:
+
 ![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Grammar%20Synthesizers.jpg)
 
