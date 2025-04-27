@@ -6,16 +6,29 @@ can be integrated into a Go module.  Note, to generate Go code for your project
 using a command-line interface use the `github` project located
 [here](https://github.com/craterdog/go-development-tools).
 
-The code generators in this project operate on the _abstract syntax tree_ (AST)
-for a design model—either a language syntax, or a Go class model as follows:
-1. A template-driven _synthesizer_ uses the information from the design model to
-   create task specific code snippets consistent with the _Crater Dog
-   Technologies™_ (craterdog)
-   [Coding Conventions](https://github.com/craterdog/go-class-model/wiki/Coding-Conventions).
-1. A file-type specific code _generator_ assembles these code snippets into a
-   final Go file that is also compliant with the coding conventions.
+The code generators in this project operate on a design model that has been
+captured as an _abstract syntax tree_ (AST).
 
-Let's look at this process in more detail.
+![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
+
+The design model may be based off of one of the following:
+ * `Syntax.cdsn` - A language syntax definition using
+   [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki) (CDSN).
+ * `Package.go` - A Go class model definition that is compliant with the
+   [Crater Dog Coding Conventions](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
+
+There are three additional parts to the code generation process:
+ * **Analysis** - The design model AST is analyzed and key aspects extracted.
+ * **Synthesis** - The key aspects are integrated with Go code templates.
+ * **Generation** - The filled in code templates are combined into a file.
+
+We will now look at each of these parts in more detail.
+
+### Analysis
+
+### Synthesis
+
+### Generation
 
 ### Code Generation
 The code generators are file-type specific and can generate the following types

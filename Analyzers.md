@@ -1,0 +1,27 @@
+<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+
+### Overview
+Each analyzer visits a design model—using the
+[GoF Visitor Pattern](https://en.wikipedia.org/wiki/Visitor_pattern)—and
+extracts the key aspects from the model for use by the
+[synthesizers](Synthesizers).
+
+![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
+
+We look at the interface to each type of analyzer below.
+
+### Language Syntax Analyzers
+A syntax analyzer processes the design model for a language syntax.
+
+![Syntax Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Syntax%20Analyzers.jpg)
+
+The extracted aspects of the language syntax can then be used to generate the
+corresponding AST and grammar packages supporting that language.
+
+### Class Model Analyzers
+A model analyzer processes the design model for a class model.
+
+![Model Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Model%20Analyzers.jpg)
+
+The extracted aspects of the class model can then be used to generate the
+classes for the model along with the `Module.go` file for the enclosing module.
