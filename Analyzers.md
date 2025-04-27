@@ -20,13 +20,18 @@ corresponding AST and grammar packages supporting that language.
 
 ![Project Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Project%20Generation.jpg)
 
-### Package Analyzers
+### Model Analyzers
 A package analyzer processes the design model for a class model stored in a Go
 `Package.go` file.
 
 ![Model Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Model%20Analyzers.jpg)
 
-The extracted aspects of a class model can then be used to generate the
+The extracted aspects of a single abstract class can then be used to generate
+the corresponding class implementation.
+
+![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
+
+The extracted aspects of a class model can then be used to generate all the
 classes for the model.
 
 ![Classes Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Classes%20Generation.jpg)
@@ -35,15 +40,4 @@ The extracted aspects of multiple class models (i.e. packages) can be used to
 generate the `Module.go` file for the Go module enclosing the packages.
 
 ![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
-
-### Class Analyzers
-A class analyzer processes the design model for a single abstract class stored
-in a Go `Package.go` file.
-
-![Class Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Analyzers.jpg)
-
-The extracted aspects of an abstract class can then be used to generate the
-corresponding class implementation.
-
-![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
 
