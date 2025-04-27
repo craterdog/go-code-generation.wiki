@@ -11,20 +11,24 @@ captured as an _abstract syntax tree_ (AST).
 
 ![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
 
-The design model may be based off of one of the following:
+The design model may be based off of one of the following file types:
  * `Syntax.cdsn` - A language syntax definition using
    [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki) (CDSN).
  * `Package.go` - A Go class model definition that is compliant with the
    [Crater Dog Coding Conventions](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
 
-There are three additional parts to the code generation process:
- * **Analysis** - The design model AST is analyzed and key aspects extracted.
- * **Synthesis** - The key aspects are integrated with Go code templates.
- * **Generation** - The filled in code templates are combined into a file.
+There are three additional aspects to the code generation process:
+ * _Analysis_ - The design model is analyzed and key aspects extracted.
+ * _Synthesis_ - The key aspects of the design model are integrated with Go code
+   templates.
+ * _Generation_ - The filled in code templates are combined into a completed
+   file.
 
 We will now look at each of these parts in more detail.
 
 ### Analysis
+
+![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
 
 ### Synthesis
 
@@ -106,28 +110,9 @@ for classDeclarations.HasNext() {
 }
 ```
 
-### Under the Covers
-The package structure for this `github` project is as follows:
+### Module Interface
+The following UML diagram shows the constructors and class functions defined for
+packages that make up this module.
 
-![Package Structure](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Packages.jpg)
-
-The class model for the `generator` package is:
-
-![Generators Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generators.jpg)
-
-The class model for the module related synthesizers in the `synthesizer` package is:
-
-![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
-
-The class model for the package related synthesizers in the `synthesizer` package is:
-
-![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
-
-The class model for the AST related synthesizers in the `synthesizer` package is:
-
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/AST%20Synthesizers.jpg)
-
-The class model for the grammar related synthesizers in the `synthesizer` package is:
-
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Grammar%20Synthesizers.jpg)
+![Module Interface](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Interface.jpg)
 

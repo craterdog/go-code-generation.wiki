@@ -18,6 +18,8 @@ A syntax analyzer processes the design model for a language syntax.
 The extracted aspects of the language syntax can then be used to generate the
 corresponding AST and grammar packages supporting that language.
 
+![Project Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Project%20Generation.jpg)
+
 ### Class Model Analyzers
 A model analyzer processes the design model for a class model.
 
