@@ -20,7 +20,7 @@ corresponding AST and grammar packages supporting that language.
 
 ![Project Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Project%20Generation.jpg)
 
-### Model Analyzers
+### Class Model Analyzers
 A package analyzer processes the design model for a class model stored in a Go
 `Package.go` file.
 
