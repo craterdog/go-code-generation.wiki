@@ -25,10 +25,13 @@ A model analyzer processes the design model for a class model.
 
 ![Model Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Model%20Analyzers.jpg)
 
-The extracted aspects of the class model can then be used to generate the
-classes for the model along with the `Module.go` file for the enclosing module.
+The extracted aspects of a class model can then be used to generate the
+classes for the model.
 
 ![Classes Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Classes%20Generation.jpg)
+
+The extracted aspects of multiple class models (i.e. packages) can be used to
+generate the `Module.go` file for the Go module enclosing the packages.
 
 ![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
 
