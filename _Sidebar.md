@@ -5,4 +5,4 @@
 ### Code Generation
 * [Analyzers](Analyzers)
 * [Synthesizers](Synthesizers)
-* [Generators](Generators)
+* [Assemblers](Assemblers)

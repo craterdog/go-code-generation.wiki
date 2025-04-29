@@ -1,7 +1,7 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="30%">
 
 ### Overview
-Each analyzer visits a design model—using the
+Each analyzer in this package visits a design model—using the
 [GoF Visitor Pattern](https://en.wikipedia.org/wiki/Visitor_pattern)—and
 extracts the key aspects from the model for use by the
 [synthesizers](Synthesizers).
