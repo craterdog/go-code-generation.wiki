@@ -1,133 +1,76 @@
 <img src="https://craterdog.com/images/CraterDog.png" width="30%">
 
 ### Overview
-This `github` project provides template-driven code generation capabilities that
-can be integrated into a Go module.  Note, to generate Go code for your project
-using a command-line interface use the `github` project located
-[here](https://github.com/craterdog/go-development-tools).
-
-The code generators in this project operate on a design model that has been
-captured as an _abstract syntax tree_ (AST).
+Each synthesizer in this package uses Go code templates to synthesize valid Go
+code snippets that can then be combined by one of the [assemblers](Assemblers).
 
 ![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
 
-The design model may be based off of one of the following:
- * `Syntax.cdsn` - A language syntax definition using
-   [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki) (CDSN).
- * `Package.go` - A Go class model definition that is compliant with the
-   [Crater Dog Coding Conventions](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
+The Go code templates conform to the Crater Dog Coding Guidelines located
+[here](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions),
+as do the resulting Go code snippets.
 
-There are three additional parts to the code generation process:
- * **Analysis** - The design model AST is analyzed and key aspects extracted.
- * **Synthesis** - The key aspects are integrated with Go code templates.
- * **Generation** - The filled in code templates are combined into a file.
+We look at the interface to each type of synthesizer below.
 
-We will now look at each of these parts in more detail.
+### Module Template Driven Synthesizers
+A module synthesizer merges information extracted from a set of class models
+(`Package.go` files) with module specific code templates to form Go code
+snippets.
 
-### Analysis
+![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
 
-### Synthesis
+The following module synthesizer is supported:
+ * `ModuleSynthesizer` - Creates a `Module.go` file associated with a set of
+     packages (`Package.go` files).
 
-### Generation
+The Go code snippets are then assembled into a `Module.go` file for a project.
 
-### Code Generation
-The code generators are file-type specific and can generate the following types
-of Go files:
- * `Module.go` - This root-level file promotes the package-level type and class
-   declarations to the module level and provides default constructors for each
-   class.
- * `Package.go` - Each package has one of these files that defines the types and
-   classes exported by the package.
- * `<className>.go` - Each abstract class defined within a package has a
-   concrete implementation defined in a separate file based on the class name.
+![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
+
+### Package Template Driven Synthesizers
+A package synthesizer merges information extracted from a syntax model
+(`Syntax.cdsn` file) with package specific code templates to form Go code
+snippets.
+
+![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
+
+The following package synthesizers are supported:
+ * `PackageSynthesizer` - Creates an example `Package.go` file.
+ * `AstSynthesizer` - Creates an `ast/Package.go` file based on a syntax model.
+ * `GrammarSynthesizer` - Creates  `grammar/Package.go` file based on a syntax
+   model.
+
+The Go code snippets are then assembled into a `Package.go` file.
+
+![Package Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Generation.jpg)
+
+### Class Template Driven Synthesizers
+A class synthesizer merges information about a single class extracted from a
+class model (`Package.go` file) with class specific code templates to form Go
+code snippets.
+
+![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Synthesizers.jpg)
+
+The following class synthesizers are supported:
+ * `ClassSynthesizer` - Creates a concrete class based on its abstract interface.
+ * `NodeSynthesizer` - Creates an AST node class based on its abstract interface.
+ * `TokenSynthesizer` - Creates a `Token` class for use by the scanner class.
+ * `ScannerSynthesizer` - Creates the `Scanner` class based on a syntax model.
+ * `ParserSynthesizer` - Creates the `Parser` class based on a syntax model.
+ * `ValidatorSynthesizer` - Creates the `Validator` class based on a syntax model.
+ * `FormatterSynthesizer` - Creates the `Formatter` class based on a syntax model.
+ * `VisitorSynthesizer` - Creates the `Visitor` class based on a syntax model.
+ * `ProcessorSynthesizer` - Creates the `Processor` class based on a syntax model.
+
+The Go code snippets are then assembled into a `<class>.go` file for a package.
+
+![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
 
 ### Template-Based Synthesis
 Whereas code generators enforce the overall structure of the types of Go files
 described above, each template-based synthesizer targets a specific kind of
 generated file within a Go file type:
  * `ModuleTemplateDriven`
-   * `ModuleSynthesizer` - Creates a `Module.go` file associated with a set of
-     packages.
  * `PackageTemplateDriven`
-   * `PackageSynthesizer` - Creates an example `Package.go` file.
-   * `AstSynthesizer` - Creates an `ast/Package.go` file based on a model.
-   * `GrammarSynthesizer` - Creates  `grammar/Package.go` file based on a model.
  * `ClassTemplateDriven`
-   * `ClassSynthesizer` - Creates a class template based on its abstract interfaces.
-   * `NodeSynthesizer` - Creates an AST node class based on a model.
-   * `TokenSynthesizer` - Creates a `Token` class for use by the scanner.
-   * `ScannerSynthesizer` - Creates the `Scanner` class based on a model.
-   * `ParserSynthesizer` - Creates the `Parser` class based on a model.
-   * `ValidatorSynthesizer` - Creates the `Validator` class based on a model.
-   * `FormatterSynthesizer` - Creates the `Formatter` class based on a model.
-
-### Getting Started
-If you want to add code generation capabilities to your own `github` project
-you can do something like the following which generates the `ast/Package.go`
-and `grammar/Package.go` files containing the class models for the language
-syntax notation defined in a `Syntax.cdsn` file:
-```go
-import (
-	mod "github.com/craterdog/go-class-model/v5"
-	gen "github.com/craterdog/go-code-generation/v5"
-	uti "github.com/craterdog/go-missing-utilities/v2"
-	sts "strings"
-)
-
-// Retrieve the example class model.
-var packageName = "example"
-var filename = packageName + "/Package.go"
-var source = uti.ReadFile(filename)
-var model = mod.ParseSource(source)
-
-// Generate the concrete class templates based on the class model.
-var moduleName = "github.com/craterdog/go-test-example/v2"
-var generator = gen.ClassGenerator()
-var interfaceDeclarations = model.GetInterfaceDeclarations()
-var classSection = interfaceDeclarations.GetClassSection()
-var classDeclarations = classSection.GetClassDeclarations().GetIterator()
-for classDeclarations.HasNext() {
-	// Generate a new concrete class file.
-	var classDeclaration = classDeclarations.GetNext()
-	var className = classDeclaration.GetDeclaration().GetName()
-	className = sts.TrimSuffix(className, "ClassLike")
-	className = uti.MakeLowerCase(className)
-	var classSynthesizer = gen.ClassSynthesizer(model, className)
-	source = generator.GenerateClass(
-		moduleName,
-		packageName,
-		className,
-		classSynthesizer,
-	)
-
-	// Save the newly generated concrete class file.
-	filename = packageName + "/" + className + ".go"
-	uti.WriteFile(filename, source)
-}
-```
-
-### Under the Covers
-The package structure for this `github` project is as follows:
-
-![Package Structure](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Packages.jpg)
-
-The class model for the `generator` package is:
-
-![Generators Package](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Generators.jpg)
-
-The class model for the module related synthesizers in the `synthesizer` package is:
-
-![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
-
-The class model for the package related synthesizers in the `synthesizer` package is:
-
-![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
-
-The class model for the AST related synthesizers in the `synthesizer` package is:
-
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/AST%20Synthesizers.jpg)
-
-The class model for the grammar related synthesizers in the `synthesizer` package is:
-
-![Class Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Grammar%20Synthesizers.jpg)
 
