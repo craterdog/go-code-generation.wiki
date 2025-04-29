@@ -26,13 +26,8 @@ A package analyzer processes the design model for a class model stored in a Go
 
 ![Model Analyzers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Model%20Analyzers.jpg)
 
-The extracted aspects of a single abstract class can then be used to generate
-the corresponding class implementation.
-
-![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
-
-The extracted aspects of a class model can then be used to generate all the
-classes for the model.
+The extracted aspects of a class model can then be used to generate the concrete
+class implementations for the model.
 
 ![Classes Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Classes%20Generation.jpg)
 
