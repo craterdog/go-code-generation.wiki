@@ -19,7 +19,7 @@ The design model is based on one of the following file types:
 
 This Go module is made up of the following packages:
 
-![Package Model](https://raw.githubusercontent.com/wiki/craterdog/go-code-development/docs/images/Package%20Model.jpg)
+![Packages](https://raw.githubusercontent.com/wiki/craterdog/go-code-development/docs/images/Packages.jpg)
 
 To view the details of a particular package, click on links listed in the side
 bar in the upper right corner [↗️](Home) of this page.
