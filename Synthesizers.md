@@ -17,6 +17,8 @@ A module synthesizer merges information extracted from a set of class models
 (`Package.go` files) with module specific code templates to form Go code
 snippets.
 
+![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
+
 #### Module Synthesizer
 A module synthesizer creates a Go `Module.go` file associated with a set of
 enclosed Go packages (`Package.go` files).
@@ -26,12 +28,12 @@ enclosed Go packages (`Package.go` files).
 The resulting Go code snippets are then assembled into a `Module.go` file for
 a project.
 
-![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
-
 ### Package Template Driven Synthesizers
 A package synthesizer merges information extracted from a syntax model
 (`Syntax.cdsn` file) with package specific code templates to form Go code
 snippets.
+
+![Package Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Generation.jpg)
 
 #### Example Package Synthesizer
 An example package synthesizer creates a new example Go `Package.go` file.
@@ -49,12 +51,12 @@ grammar packages:
 
 The resulting Go code snippets are then assembled into a `Package.go` file.
 
-![Package Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Generation.jpg)
-
 ### Class Template Driven Synthesizers
 A class synthesizer merges information about a single class extracted from a
 class model (`Package.go` file) with class specific code templates to form Go
 code snippets.
+
+![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
 
 #### Concrete Class Synthesizer
 A class synthesizer creates a concrete class based on its abstract interface.
@@ -81,6 +83,4 @@ related classes:
 
 The resulting Go code snippets are then assembled into a `<class>.go` file of
 the correct type within a package.
-
-![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
 
