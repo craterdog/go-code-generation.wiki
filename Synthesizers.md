@@ -21,7 +21,7 @@ The following module synthesizer is supported:
  * `ModuleSynthesizer` - Creates a `Module.go` file associated with a set of
      packages (`Package.go` files).
 
-![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizers.jpg)
+![Module Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizer.jpg)
 
 The resulting Go code snippets are then assembled into a `Module.go` file for
 a project.
