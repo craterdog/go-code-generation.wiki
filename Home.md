@@ -2,9 +2,13 @@
 
 ### Overview
 This `github` project provides template-driven code generation capabilities that
-can be integrated into a Go module.  Note, to generate Go code for your project
-using a command-line interface use the `github` project located
-[here](https://github.com/craterdog/go-development-tools).
+can be integrated into a Go module.
+
+⚠️  _Note, this is a very powerful framework but requires advance knowledge of
+template-based code generation to use directly.  However, to generate Go code
+for your project using a command-line interface it is much easier to use the
+`github` project located
+[here](https://github.com/craterdog/go-development-tools)._
 
 The code generation components in this project operate on a design model that
 has been captured as an _abstract syntax tree_ (AST).
