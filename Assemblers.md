@@ -35,6 +35,7 @@ package.
 ### Module Assemblers
 A module assembler combines the code snippets created by a module synthesizer
 into a single Go `Module.go` file for the Go module.
+
 ![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
 
 The generated `Module.go` file uplevels the exports from the Go packages
