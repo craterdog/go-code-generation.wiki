@@ -58,7 +58,7 @@ code snippets.
 
 ![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
 
-The resulting Go code snippets are then assembled into a `<class>.go` file of
+The resulting Go code snippets are then assembled into a `<Class>.go` file of
 the correct type within a package.
 
 #### Concrete Class Synthesizer
