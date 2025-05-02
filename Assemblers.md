@@ -23,22 +23,22 @@ developer to augment.
 
 ### Package Assemblers
 A package assembler combines the code snippets created by a package synthesizer
-into a single Go `package_spec.go` file for a Go package.
+into a single Go `package_api.go` file for a Go package.
 
 ![Package Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Generation.jpg)
 
-The generated `package_spec.go` file contains the complete class model for the
+The generated `package_api.go` file contains the complete class model for the
 package.
 
 ![Package Assembler](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Assembler.jpg)
 
 ### Module Assemblers
 A module assembler combines the code snippets created by a module synthesizer
-into a single Go `module_spec.go` file for the Go module.
+into a single Go `module_api.go` file for the Go module.
 
 ![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
 
-The generated `module_spec.go` file uplevels the exports from the Go packages
+The generated `module_api.go` file uplevels the exports from the Go packages
 contained within the module.  It also provides default constructors for each
 class defined in each package.
 

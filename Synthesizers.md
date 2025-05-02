@@ -14,17 +14,17 @@ We look at the interface to each type of synthesizer below.
 
 ### Module Template Driven Synthesizers
 A module synthesizer merges information extracted from a set of class models
-(`package_spec.go` files) with module specific code templates to form Go code
+(`package_api.go` files) with module specific code templates to form Go code
 snippets.
 
 ![Module Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Generation.jpg)
 
-The resulting Go code snippets are then assembled into a `module_spec.go` file for
+The resulting Go code snippets are then assembled into a `module_api.go` file for
 a project.
 
 #### Module Synthesizer
-A module synthesizer creates a Go `module_spec.go` file associated with a set of
-enclosed Go packages (`package_spec.go` files).
+A module synthesizer creates a Go `module_api.go` file associated with a set of
+enclosed Go packages (`package_api.go` files).
 
 ![Module Synthesizer](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Synthesizer.jpg)
 
@@ -35,25 +35,25 @@ snippets.
 
 ![Package Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Generation.jpg)
 
-The resulting Go code snippets are then assembled into a `package_spec.go` file.
+The resulting Go code snippets are then assembled into a `package_api.go` file.
 
 #### Example Package Synthesizer
-An example package synthesizer creates a new example Go `package_spec.go` file.
+An example package synthesizer creates a new example Go `package_api.go` file.
 
 ![Package Synthesizer](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizer.jpg)
 
 #### Grammar Package Synthesizers
 The following additional package synthesizers are used to create language
 grammar packages:
- * `AstSynthesizer` - Creates an `ast/package_spec.go` file based on a syntax model.
- * `GrammarSynthesizer` - Creates  `grammar/package_spec.go` file based on a syntax
+ * `AstSynthesizer` - Creates an `ast/package_api.go` file based on a syntax model.
+ * `GrammarSynthesizer` - Creates  `grammar/package_api.go` file based on a syntax
    model.
 
 ![Package Synthesizers](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Package%20Synthesizers.jpg)
 
 ### Class Template Driven Synthesizers
 A class synthesizer merges information about a single class extracted from a
-class model (`package_spec.go` file) with class specific code templates to form Go
+class model (`package_api.go` file) with class specific code templates to form Go
 code snippets.
 
 ![Class Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Class%20Generation.jpg)
