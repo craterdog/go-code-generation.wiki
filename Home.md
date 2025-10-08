@@ -13,7 +13,7 @@ for your project using a command-line interface it is much easier to use the
 The code generation components in this project operate on a design model that
 has been captured as an _abstract syntax tree_ (AST).
 
-![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Code%20Generation.jpg)
+![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/CodeGeneration.jpg)
 
 The design model is based on one of the following file types:
  * `syntax.cdsn` - A language syntax definition using
@@ -32,5 +32,5 @@ bar in the upper right corner [↗️](Home) of this page.
 The following UML diagram shows the constructors and class functions defined for
 the packages that make up this module.
 
-![Module Interface](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/Module%20Interface.jpg)
+![Module Interface](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/ModuleInterface.jpg)
 
