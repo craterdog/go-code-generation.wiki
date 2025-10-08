@@ -1458,7 +1458,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Package Synthesizer",
+					"name": "PackageSynthesizer",
 					"ownedViews": [
 						{
 							"_type": "UMLInterfaceView",
@@ -4722,7 +4722,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Module Synthesizer",
+					"name": "ModuleSynthesizer",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -7942,7 +7942,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Package Synthesizers",
+					"name": "PackageSynthesizers",
 					"ownedViews": [
 						{
 							"_type": "UMLInterfaceView",
@@ -11279,7 +11279,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Grammar Synthesizers",
+					"name": "GrammarSynthesizers",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -13828,7 +13828,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Syntax Analyzer",
+					"name": "SyntaxAnalyzer",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -15692,7 +15692,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Model Analyzers",
+					"name": "ModelAnalyzers",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -18749,7 +18749,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Module Assembler",
+					"name": "ModuleAssembler",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -20596,7 +20596,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Package Assembler",
+					"name": "PackageAssembler",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -22515,7 +22515,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Class Assembler",
+					"name": "ClassAssembler",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -24524,7 +24524,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Module Interface",
+					"name": "ModuleInterface",
 					"ownedViews": [
 						{
 							"_type": "UMLClassView",
@@ -26499,7 +26499,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Class Synthesizer",
+					"name": "ClassSynthesizer",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
@@ -28495,7 +28495,7 @@
 					"_parent": {
 						"$ref": "AAAAAAGTguRfU31C6Vk="
 					},
-					"name": "Node Synthesizer",
+					"name": "NodeSynthesizer",
 					"ownedViews": [
 						{
 							"_type": "UMLTextBoxView",
