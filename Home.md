@@ -17,9 +17,11 @@ has been captured as an _abstract syntax tree_ (AST).
 
 The design model is based on one of the following file types:
  * `syntax.cdsn` - A language syntax defined using
-   [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki) (CDSN).
+   [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki)
+   (CDSN).
  * `package_api.go` - A Go class model that is defined using
-   [Go Class Model Notation™](https://github.com/craterdog/go-class-model/wiki).
+   [Go Class Model Notation™](https://github.com/craterdog/go-class-model/wiki)
+   (GCMN).
 
 This Go module is made up of the following packages:
 
