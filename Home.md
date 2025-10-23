@@ -16,10 +16,10 @@ has been captured as an _abstract syntax tree_ (AST).
 ![Code Generation](https://raw.githubusercontent.com/wiki/craterdog/go-code-generation/docs/images/CodeGeneration.jpg)
 
 The design model is based on one of the following file types:
- * `syntax.cdsn` - A language syntax definition using
+ * `syntax.cdsn` - A language syntax defined using
    [Crater Dog Syntax Notation™](https://github.com/craterdog/go-syntax-notation/wiki) (CDSN).
- * `package_api.go` - A Go class model definition that is compliant with the
-   [Crater Dog Coding Conventions](https://github.com/craterdog/go-development-tools/wiki/Coding-Conventions).
+ * `package_api.go` - A Go class model that is defined using
+   [Go Class Model Notation™](https://github.com/craterdog/go-class-model/wiki).
 
 This Go module is made up of the following packages:
 
