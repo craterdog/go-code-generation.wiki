@@ -1,4 +1,4 @@
-<img src="https://craterdog.com/images/CraterDog.png" width="30%">
+[<img src="https://craterdog.com/images/CraterDog.png" width="30%">](https://craterdog.com)
 
 ### Overview
 Each synthesizer in this package uses Go code templates to synthesize valid Go
